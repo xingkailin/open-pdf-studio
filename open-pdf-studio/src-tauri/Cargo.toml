@@ -30,7 +30,7 @@ dirs = "5"
 whoami = "1"
 base64 = "0.22"
 open = "5"
-zip = "2"
+zip = "4"
 
 tauri-plugin-deep-link = "2"
 tauri-plugin-single-instance = "2"
@@ -48,7 +48,7 @@ clap = { version = "4", features = ["derive"] }
 # token storage + multipart uploads to the Accounts API.
 keyring = { version = "3", features = ["windows-native"] }
 sha2 = "0.10"
-rand = "0.8"
+rand = "0.9"
 url = "2"
 urlencoding = "2"
 tokio = { version = "1", features = ["sync", "macros", "rt-multi-thread", "net", "process", "io-util", "time"] }
@@ -64,7 +64,7 @@ axum = "0.8"
 # Direct dep for MCP tool handlers that need to inspect PDF structure (page
 # count, etc). Pinned to match `open-pdf-render`'s transitive version so the
 # resolver picks a single lopdf in Cargo.lock.
-lopdf = "0.34"
+lopdf = "0.42"
 
 [target.'cfg(not(target_os = "android"))'.dependencies]
 tauri-plugin-updater = "2"
